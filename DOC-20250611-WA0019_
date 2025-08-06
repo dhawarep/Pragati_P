@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pragati Dhaware | Portfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet"/>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #f4f7fc;
+    }
+    .navbar {
+      background: linear-gradient(to right, #004d99, #3399ff);
+    }
+    .navbar-brand, .nav-link {
+      color: white !important;
+      font-weight: 500;
+    }
+    .section {
+      padding: 60px 0;
+    }
+    .hero {
+      background: url('https://images.unsplash.com/photo-1555949963-aa79dcee981d?auto=format&fit=crop&w=1600&q=80') no-repeat center center/cover;
+      color: white;
+      text-align: center;
+      padding: 150px 20px;
+    }
+    .hero h1 {
+      font-size: 3.5rem;
+      font-weight: bold;
+      text-shadow: 2px 2px 5px #000;
+    }
+    .typed-text {
+      font-size: 1.2rem;
+      font-weight: 500;
+      color: #fff;
+      text-shadow: 1px 1px 3px #000;
+    }
+    .btn-resume {
+      background: #fff;
+      color: #004d99;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 20px;
+      font-weight: 600;
+      margin-top: 15px;
+    }
+    .btn-resume:hover {
+      background: #cce0ff;
+    }
+    .project-card {
+      border: 1px solid #dee2e6;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+      background: white;
+    }
+    .footer {
+      background: #004d99;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+    .skills .col-md-3 {
+      font-size: 1.1rem;
+      font-weight: 500;
+      margin-bottom: 10px;
+    }
+    .filter-btns {
+      margin-bottom: 30px;
+      text-align: center;
+    }
+    .filter-btns button {
+      margin: 5px;
+      padding: 8px 15px;
+      border: none;
+      border-radius: 5px;
+      background-color: #004d99;
+      color: white;
+      font-weight: 500;
+    }
+    .filter-btns button:hover {
+      background-color: #0066cc;
+    }
+  </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg">
+  <div class="container">
+    <a class="navbar-brand" href="#">Pragati Dhaware</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<section class="hero">
+  <h1>Hi, I'm Pragati Dhaware</h1>
+  <p class="typed-text"><span id="typed"></span></p>
+  <a href="C:\Users\Pragati\Downloads\Pragati_resume2025" class="btn-resume" download>📄 Download Resume</a>
+</section>
+
+<section id="about" class="section">
+  <div class="container text-center" data-aos="fade-up">
+    <img src="C:\Users\Pragati\Downloads\Pragati_photo.webp"  style="margin-top:-90px" class="rounded-circle" width="150" height="150" alt="Pragati" />
+     
+    <h2 class="mt-3">About Me</h2>
+    <p>Results-driven IT Engineer with 1 year of experience in full-stack development, proficient in Python, JavaScript, and Django. Skilled in building scalable web applications and enhancing performance to improve user experience.</p>
+  </div>
+</section>
+
+<section id="projects" class="section bg-light">
+  <div class="container">
+    <h2 class="text-center mb-5" data-aos="fade-up">Projects</h2>
+    <div class="filter-btns">
+      <button onclick="filterProjects('all')">All</button>
+      <button onclick="filterProjects('web')">Web</button>
+      <button onclick="filterProjects('python')">Python</button>
+      <button onclick="filterProjects('ml')">ML</button>
+    </div>
+    <div class="row g-4" id="project-list">
+      <div class="col-md-6 project-item web python" data-aos="fade-up">
+        <div class="project-card">
+          <h5>DCS & LAB Data Analysis</h5>
+          <p>Flask web app to analyze Excel files with Chart.js for visualization. Reduced manual processing time by 60%.</p>
+        </div>
+      </div>
+      <div class="col-md-6 project-item ml python" data-aos="fade-up">
+        <div class="project-card">
+          <h5>Face Detection Attendance System</h5>
+          <p>Used OpenCV to create a high-accuracy real-time face detection system for automated attendance.</p>
+        </div>
+      </div>
+      <div class="col-md-6 project-item web python" data-aos="fade-up">
+        <div class="project-card">
+          <h5>Procurement Tracking System</h5>
+          <p>Admin dashboard built with Django to track procurement activity effectively and reduce processing time.</p>
+        </div>
+      </div>
+      <div class="col-md-6 project-item web" data-aos="fade-up">
+        <div class="project-card">
+          <h5>Loan Management System</h5>
+          <p>Web-based application for managing gold, car, and medical loans using full-stack technologies.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="section skills">
+  <div class="container" data-aos="fade-up">
+    <h2 class="text-center mb-5">Skills</h2>
+    <div class="row text-center">
+      <div class="col-md-3">Python</div>
+      <div class="col-md-3">Django</div>
+      <div class="col-md-3">Flask</div>
+      <div class="col-md-3">JavaScript</div>
+      <div class="col-md-3">HTML/CSS</div>
+      <div class="col-md-3">Bootstrap</div>
+      <div class="col-md-3">MySQL</div>
+      <div class="col-md-3">Spring Boot</div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section bg-light">
+  <div class="container text-center" data-aos="fade-up">
+    <h2>Contact Me</h2>
+    <p><i class="fas fa-phone"></i> 7666437229</p>
+    <p><i class="fas fa-envelope"></i> dhawarep884@gmail.com</p>
+    <p><i class="fab fa-linkedin"></i> <a href="https://www.linkedin.com/in/pragati-dhaware" target="_blank">LinkedIn</a></p>
+  </div>
+</section>
+
+<div class="footer">
+  <p>© 2025 Pragati Dhaware | Portfolio</p>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init();
+
+  new Typed('#typed', {
+    strings: ["Python Developer", "Django Expert", "Flask Developer", "MySQL Enthusiast", "Full Stack Developer"],
+    typeSpeed: 60,
+    backSpeed: 30,
+    loop: true
+  });
+
+  function filterProjects(type) {
+    const projects = document.querySelectorAll('.project-item');
+    projects.forEach(proj => {
+      if (type === 'all' || proj.classList.contains(type)) {
+        proj.style.display = 'block';
+      } else {
+        proj.style.display = 'none';
+      }
+    });
+  }
+</script>
+</body>
+</html>
